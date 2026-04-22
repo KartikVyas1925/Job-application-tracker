@@ -1,0 +1,18 @@
+# Core framework
+streamlit==1.32.2
+
+# Database
+sqlmodel==0.0.16
+SQLAlchemy==1.4.49
+
+# Scheduling
+apscheduler==3.10.4
+
+# Env vars
+python-dotenv==1.0.1
+
+# PDF & NLP (basic)
+PyPDF2==3.0.1
+
+# Email
+secure-smtplib==0.1.1
